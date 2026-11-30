@@ -266,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0185-department-top-three-salaries](https://github.com/ratan2404/LeetCode-Solutions/tree/master/0185-department-top-three-salaries) |
 | [0196-delete-duplicate-emails](https://github.com/ratan2404/LeetCode-Solutions/tree/master/0196-delete-duplicate-emails) |
 | [0511-game-play-analysis-i](https://github.com/ratan2404/LeetCode-Solutions/tree/master/0511-game-play-analysis-i) |
+| [0577-employee-bonus](https://github.com/ratan2404/LeetCode-Solutions/tree/master/0577-employee-bonus) |
 ## Design
 |  |
 | ------- |
