@@ -12,6 +12,7 @@ class Solution {
         return prev;
     }
     public ListNode reverseBetween(ListNode head, int left, int right) {
+        // esme list ko 3 part me tod ke tab solve kiya gaya hai fir bich wale ko reverse karke fir dono ke bich me jod diya gaya hai
         ListNode dummy = new ListNode(-1);
         dummy.next = head;
         ListNode temp = dummy;
